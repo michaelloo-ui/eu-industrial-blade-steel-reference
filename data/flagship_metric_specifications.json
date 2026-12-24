@@ -1,0 +1,302 @@
+[
+  {
+    "sku_code": "IB-SHR-404023-D2",
+    "series": "S01",
+    "name_en": "40 × 40 × 23 mm Forged DIN 1.2379 (D2) Reversible Shredder Knife — Compatible with Weima WL / WLK",
+    "dimensions_mm": "40 × 40 × 23 mm (M12 CSK)",
+    "material_or_grade": "Forged DIN 1.2379 / X153CrMoV12 / AISI D2 / K110",
+    "key_specification": "58 ± 2 HRC · Dense forged grain · 4 concave cutting edges",
+    "compat_reference": "Compatible with Weima WL4 / WL6 / WLK single-shaft shredders (40×40×23 mm)",
+    "datasheet_page_url": "https://indublades.eu/en/part/weima-40x40x23-d2-shredder-knife/"
+  },
+  {
+    "sku_code": "IB-SHR-404020-D2",
+    "series": "S01",
+    "name_en": "40 × 40 × 20 mm Forged DIN 1.2379 (D2) Square Shredder Knife — Compatible with Vecoplan VAZ",
+    "dimensions_mm": "40 × 40 × 20 mm (M12 CSK)",
+    "material_or_grade": "Forged DIN 1.2379 / X153CrMoV12 / AISI D2 / K110",
+    "key_specification": "58 ± 2 HRC · 4 indexable cutting edges · Vacuum hardened",
+    "compat_reference": "Compatible with Vecoplan VAZ / VTH & Lindner single-shaft shredders (40×40×20 mm)",
+    "datasheet_page_url": "https://indublades.eu/en/part/vecoplan-40x40x20-d2-shredder-knife/"
+  },
+  {
+    "sku_code": "IB-SHR-343420-D2",
+    "series": "S01",
+    "name_en": "34 × 34 × 20 mm Forged DIN 1.2379 (D2) Shredder Knife — Compatible with Zerma ZSS Shredders",
+    "dimensions_mm": "34 × 34 × 20 mm (4-Edge)",
+    "material_or_grade": "Forged DIN 1.2379 / X153CrMoV12 / AISI D2",
+    "key_specification": "58 ± 2 HRC · Compact 4-edge indexable square block",
+    "compat_reference": "Compatible with Zerma ZSS / ZIS & compact EU single-shaft shredders (34×34×20 mm)",
+    "datasheet_page_url": "https://indublades.eu/en/part/zerma-34x34x20-d2-shredder-knife/"
+  },
+  {
+    "sku_code": "IB-COR-24032-BHS",
+    "series": "S02",
+    "name_en": "Ø240 × Ø32 × 1.2 mm Tungsten Carbide Corrugated Slitter Knife (2×Ø8.5 Holes — Compatible with BHS)",
+    "dimensions_mm": "Ø240 × Ø32 × 1.2 mm (2×Ø8.5)",
+    "material_or_grade": "Sub-Micron Solid Tungsten Carbide (0.8 µm · ISO K10–K20)",
+    "key_specification": "92.2 HRA · TRS ≥ 3,800 N/mm² · ±0.01 mm · 50× edge check",
+    "compat_reference": "Compatible with BHS Corrugated dry-end slitter-scorers (Ø240×Ø32×1.2 mm, 2×Ø8.5)",
+    "datasheet_page_url": "https://indublades.eu/en/part/bhs-240x32x1-2-corrugated-slitter-knife/"
+  },
+  {
+    "sku_code": "IB-COR-230110-FOS",
+    "series": "S02",
+    "name_en": "Ø230 × Ø110 × 1.1 mm Solid Carbide Corrugated Slitter Knife (6×Ø9 Holes — Compatible with Fosber)",
+    "dimensions_mm": "Ø230 × Ø110 × 1.1 mm (6×Ø9)",
+    "material_or_grade": "Sub-Micron Solid Tungsten Carbide (0.8 µm · ISO K10–K20)",
+    "key_specification": "92.2 HRA · TRS ≥ 3,800 N/mm² · ±0.01 mm · 50× mirror edge",
+    "compat_reference": "Compatible with Fosber corrugated slitter-scorers (Ø230×Ø110×1.1 mm, 6×Ø9.0)",
+    "datasheet_page_url": "https://indublades.eu/en/part/fosber-230x110x1-1-corrugated-slitter-knife/"
+  },
+  {
+    "sku_code": "IB-COR-291203-FOS",
+    "series": "S02",
+    "name_en": "Ø291 × Ø203 × 1.1 mm Large-Diameter Carbide Slitter Knife (6×Ø8.5 Holes — Compatible with Fosber)",
+    "dimensions_mm": "Ø291 × Ø203 × 1.1 mm (6×Ø8.5)",
+    "material_or_grade": "Sub-Micron Solid Tungsten Carbide (0.8 µm · ISO K10–K20)",
+    "key_specification": "92.2 HRA · TRS ≥ 3,800 N/mm² · ±0.01 mm · 50× mirror edge",
+    "compat_reference": "Compatible with Fosber large-bore slitter-scorers (Ø291×Ø203×1.1 mm, 6×Ø8.5)",
+    "datasheet_page_url": "https://indublades.eu/en/part/fosber-291x203x1-1-corrugated-slitter-knife/"
+  },
+  {
+    "sku_code": "IB-COR-240115-AGN",
+    "series": "S02",
+    "name_en": "Ø240 × Ø115 × 1.0 mm Thin-Kerf Carbide Corrugated Slitter Knife (3×Ø9 Holes — Compatible with Agnati)",
+    "dimensions_mm": "Ø240 × Ø115 × 1.0 mm (3×Ø9)",
+    "material_or_grade": "Sub-Micron Solid Tungsten Carbide (0.8 µm · ISO K10–K20)",
+    "key_specification": "92.2 HRA · Thin 1.0 mm kerf · ±0.01 mm · 50× edge check",
+    "compat_reference": "Compatible with Agnati / BP Agnati corrugators (Ø240×Ø115×1.0 mm, 3×Ø9.0)",
+    "datasheet_page_url": "https://indublades.eu/en/part/agnati-240x115x1-0-corrugated-slitter-knife/"
+  },
+  {
+    "sku_code": "IB-COR-260168-MRQ",
+    "series": "S02",
+    "name_en": "Ø260 × Ø168.3 × 1.2 mm Carbide Corrugated Slitter Knife (8×Ø10.5 Holes — Compatible with Marquip)",
+    "dimensions_mm": "Ø260 × Ø168.3 × 1.2 mm (8×Ø10.5)",
+    "material_or_grade": "Sub-Micron Solid Tungsten Carbide (0.8 µm · ISO K10–K20)",
+    "key_specification": "92.2 HRA · TRS ≥ 3,800 N/mm² · ±0.01 mm · 50× edge check",
+    "compat_reference": "Compatible with Marquip / Peters / Isowa corrugators (Ø260×Ø168.3×1.2 mm, 8×Ø10.5)",
+    "datasheet_page_url": "https://indublades.eu/en/part/marquip-260x168-3x1-2-corrugated-slitter-knife/"
+  },
+  {
+    "sku_code": "IB-FLM-4322020-3H",
+    "series": "S03",
+    "name_en": "43 × 22 × 0.20 mm Solid Tungsten Carbide 3-Hole Film Slitter Razor Blade",
+    "dimensions_mm": "43.0 × 22.0 × 0.20 mm (3-Hole)",
+    "material_or_grade": "Sub-Micron Solid Tungsten Carbide (0.6 µm)",
+    "key_specification": "28° / 8° mirror double bevel · Ra 0.021–0.025 µm · 50× check",
+    "compat_reference": "Standard EU 3-hole razor slitter holders (43×22×0.20 mm, 4 usable corners)",
+    "datasheet_page_url": "https://indublades.eu/en/part/carbide-film-slitter-43x22x0-20-3hole/"
+  },
+  {
+    "sku_code": "IB-FLM-4322030-3H",
+    "series": "S03",
+    "name_en": "43 × 22 × 0.30 mm Rigid Tungsten Carbide 3-Hole Slitter Blade for Laminates & Nonwovens",
+    "dimensions_mm": "43.0 × 22.0 × 0.30 mm (3-Hole)",
+    "material_or_grade": "Sub-Micron Solid Tungsten Carbide (0.6 µm)",
+    "key_specification": "28° / 8° double bevel · High lateral rigidity · 50× edge check",
+    "compat_reference": "Standard EU 3-hole razor slitter holders (43×22×0.30 mm, 4 usable corners)",
+    "datasheet_page_url": "https://indublades.eu/en/part/carbide-film-slitter-43x22x0-30-3hole/"
+  },
+  {
+    "sku_code": "IB-FLM-6022030-SL",
+    "series": "S03",
+    "name_en": "60 × 22 × 0.30 mm Long-Format Slotted Tungsten Carbide Slitter Blade",
+    "dimensions_mm": "60.0 × 22.0 × 0.30 mm (Slotted)",
+    "material_or_grade": "Sub-Micron Solid Tungsten Carbide (0.6 µm)",
+    "key_specification": "28° / 8° mirror bevel · Extended 60 mm reach · 50× edge check",
+    "compat_reference": "Slotted deep-reach razor slitter holders (60×22×0.30 / 0.40 mm)",
+    "datasheet_page_url": "https://indublades.eu/en/part/carbide-film-slitter-60x22x0-30-slotted/"
+  },
+  {
+    "sku_code": "IB-DIG-2508-RND",
+    "series": "S04",
+    "name_en": "Ø25 × Ø8 × 0.63 mm Carbide Rotary Blade — 10-Sided (Zünd Z50) & Round (Zünd Z53)",
+    "dimensions_mm": "Ø25.0 × Ø8.0 × 0.63 mm (10-Side Z50 / Round Z53)",
+    "material_or_grade": "Ultra-Fine Tungsten Carbide (0.4–0.6 µm · ISO K10–K30)",
+    "key_specification": "91.8–92.2 HRA · 0.005 mm parallelism · 100× mirror edge",
+    "compat_reference": "Compatible with Zünd DRT rotary heads — Z50 (3910335 · Ø25 10-sided, 3.5 mm depth) & Z53 (4800059 · Ø25 smooth round, 2.0 mm depth), plus Comelz / Atom / iECHO",
+    "datasheet_page_url": "https://indublades.eu/en/part/rotary-blade-25x8x0-63-zund-z50-compatible/"
+  },
+  {
+    "sku_code": "IB-DIG-2808-DEC",
+    "series": "S04",
+    "name_en": "Ø28 × Ø8 × 0.63 mm 10-Sided Decagonal Carbide Blade — Compatible with Zünd Z51 (Opt. Ø32 Z52)",
+    "dimensions_mm": "Ø28.0 × Ø8.0 × 0.63 mm (10-Side Z51 · Opt. Ø32 Z52)",
+    "material_or_grade": "Ultra-Fine Tungsten Carbide (0.4–0.6 µm · ISO K10–K20)",
+    "key_specification": "92.2 HRA · 10-sided anti-slip geometry · 0.005 mm · 100× check",
+    "compat_reference": "Compatible with Zünd DRT/PRT rotary heads — Ø28 mm 10-sided Z51 (3910336, max 5.0 mm depth); heavy-duty Ø32 mm Z52 (3910337, max 7.0 mm) also available in S04",
+    "datasheet_page_url": "https://indublades.eu/en/part/decagonal-blade-28x8x0-63-zund-z52-compatible/"
+  },
+  {
+    "sku_code": "IB-WD-141420-30",
+    "series": "S05",
+    "name_en": "14 × 14 × 2.0 mm (30° Bevel) 4-Edge Solid Tungsten Carbide Helical Cutterhead Insert",
+    "dimensions_mm": "14.0 × 14.0 × 2.0 mm (30° · 4-Edge)",
+    "material_or_grade": "Solid Tungsten Carbide HM (ISO K05–K10 93.6 HRA / ISO K01–K05 94.3 HRA)",
+    "key_specification": "93.6–94.3 HRA · ±0.01 mm · 30° bevel (35° & R50/R100/R150 crowned radius optional)",
+    "compat_reference": "Standard EU spiral planer cutterheads & CNC surfacing heads (14×14×2.0 mm, 30°)",
+    "datasheet_page_url": "https://indublades.eu/en/part/hm-reversible-knife-14x14x2-30deg/"
+  },
+  {
+    "sku_code": "IB-WD-301215-35",
+    "series": "S05",
+    "name_en": "30 × 12 × 1.5 mm (35° Bevel, C=14 mm) 2-Edge Tungsten Carbide Reversible Knife",
+    "dimensions_mm": "30.0 × 12.0 × 1.5 mm (C=14 mm)",
+    "material_or_grade": "Solid Tungsten Carbide HM (ISO K01–K30)",
+    "key_specification": "±0.01 mm · 35° bevel · 2-hole center pitch C = 14.0 mm",
+    "compat_reference": "Compatible with Leitz / Leuco / Homag / Weinig & standard EU 2-hole reversible router/moulder cutterheads (30×12×1.5 mm, C=14 mm)",
+    "datasheet_page_url": "https://indublades.eu/en/part/hm-reversible-knife-30x12x1-5-35deg/"
+  },
+  {
+    "sku_code": "IB-WD-501215-35",
+    "series": "S05",
+    "name_en": "50 × 12 × 1.5 mm (35° Bevel, C=26 mm) Solid Tungsten Carbide Rebating & Planing Knife",
+    "dimensions_mm": "50.0 × 12.0 × 1.5 mm (C=26 mm)",
+    "material_or_grade": "Solid Tungsten Carbide HM (ISO K01–K10)",
+    "key_specification": "±0.01 mm · 35° bevel · 2-hole center pitch C = 26.0 mm",
+    "compat_reference": "Compatible with Leitz / Leuco / Felder / SCM & EU rebating, jointing & tenoning cutterheads (50×12×1.5 mm, C=26 mm)",
+    "datasheet_page_url": "https://indublades.eu/en/part/hm-reversible-knife-50x12x1-5-35deg/"
+  },
+  {
+    "sku_code": "IB-WD-601215-35",
+    "series": "S05",
+    "name_en": "60 × 12 × 1.5 mm (35° Bevel, C=26 mm) Long-Cut Tungsten Carbide Reversible Knife",
+    "dimensions_mm": "60.0 × 12.0 × 1.5 mm (C=26 mm)",
+    "material_or_grade": "Solid Tungsten Carbide HM (ISO K01–K30)",
+    "key_specification": "±0.01 mm · 35° bevel · 2-hole center pitch C = 26.0 mm",
+    "compat_reference": "Compatible with Homag / Weinig / SCM & EU long-profile jointing & planer cutterheads (60×12×1.5 mm, C=26 mm)",
+    "datasheet_page_url": "https://indublades.eu/en/part/hm-reversible-knife-60x12x1-5-35deg/"
+  },
+  {
+    "sku_code": "IB-SLT-1509015-D2",
+    "series": "S06",
+    "name_en": "Ø150 × Ø90 × 1.5 mm (and Ø150 × Ø70) SKD11 / DIN 1.2379 Top Circular Shear Slitter Knife",
+    "dimensions_mm": "Ø150 × Ø90 (or Ø70) × 1.5 mm",
+    "material_or_grade": "Hardened DIN 1.2379 / JIS SKD11 / AISI D2 Tool Steel",
+    "key_specification": "60–62 HRC · Flatness ≤ 0.02 mm · Precision ground bevel",
+    "compat_reference": "Standard EU pneumatic & shaft-mounted shear top slitters (Ø150×Ø90/70×1.5 mm)",
+    "datasheet_page_url": "https://indublades.eu/en/part/circular-slitter-150x90x1-5-skd11/"
+  },
+  {
+    "sku_code": "IB-DIG-Z10-150",
+    "series": "S04",
+    "name_en": "1.5 mm Double-Edge Tungsten Carbide Drag Blade — Compatible with Zünd Z10 (3910301) / Z11",
+    "dimensions_mm": "T = 1.50 mm · Cut Depth 4.8 mm (Z10) / 6.9 mm (Z11)",
+    "material_or_grade": "Sub-Micron Solid Tungsten Carbide (0.5 µm · ISO K10–K20)",
+    "key_specification": "92.2 HRA · Double-edge flat-stock drag blade · 100× check",
+    "compat_reference": "Compatible with Zünd Z10 (Ref. 3910301) / Z11 universal drag cutting tools",
+    "datasheet_page_url": "https://indublades.eu/en/part/zund-z10-3910301-carbide-drag-blade/"
+  },
+  {
+    "sku_code": "IB-DIG-Z20-063",
+    "series": "S04",
+    "name_en": "0.63 mm Pointed Oscillating Carbide Blade — Compatible with Zünd Z20 (3910313) & Kongsberg BLD-SF420",
+    "dimensions_mm": "T = 0.63 mm · Cut Depth 14.3 mm",
+    "material_or_grade": "Sub-Micron Solid Tungsten Carbide (0.5 µm · ISO K10–K20)",
+    "key_specification": "92.2 HRA · Slender pointed oscillating geometry · 100× check",
+    "compat_reference": "Compatible with Zünd Z20 (3910313) & Kongsberg BLD-SF420 oscillating tools",
+    "datasheet_page_url": "https://indublades.eu/en/part/zund-z20-3910313-kongsberg-sf420-oscillating-blade/"
+  },
+  {
+    "sku_code": "IB-DIG-Z46-150",
+    "series": "S04",
+    "name_en": "1.5 mm Soft-Material Carbide Drag Blade — Compatible with Zünd Z46 (4800073), Kongsberg BLD-SF346 & Summa",
+    "dimensions_mm": "T = 1.50 mm · Cut Depth 15–20.0 mm (max 20.0 mm)",
+    "material_or_grade": "Sub-Micron Solid Tungsten Carbide (0.5 µm · ISO K10–K20)",
+    "key_specification": "92.2 HRA · High-overcut soft-material drag blade · 100× check",
+    "compat_reference": "Compatible with Zünd Z46 (4800073), Kongsberg BLD-SF346 & Summa 500-9807 drag cutting tools",
+    "datasheet_page_url": "https://indublades.eu/en/part/zund-z46-4800073-summa-500-9807-drag-blade/"
+  },
+  {
+    "sku_code": "IB-GUI-PL92-HSS",
+    "series": "S09",
+    "name_en": "1095 × 115 × 11.7 mm Inlaid HSS & TCT Guillotine Knife — Compatible with Polar 92 (E / ED / X / XT)",
+    "dimensions_mm": "1095 × 115 × 11.7 mm (11 / 22 × M10)",
+    "material_or_grade": "Inlaid 18% Tungsten HSS (DIN 1.3355) or Fine-Grain TCT Carbide",
+    "key_specification": "62–64 HRC (HSS) · Straightness ≤ 0.05 mm/m · 22°–24° bevel",
+    "compat_reference": "Compatible with Polar 92 EM / E / X / XT / N paper guillotines (1095×115×11.7 mm)",
+    "datasheet_page_url": "https://indublades.eu/en/part/polar-92-1095x115x11-7-guillotine-knife/"
+  },
+  {
+    "sku_code": "IB-GUI-PL115-HSS",
+    "series": "S09",
+    "name_en": "1390 × 160 × 13.75 mm Inlaid HSS & TCT Guillotine Knife — Compatible with Polar 115 (EMC / N / XT)",
+    "dimensions_mm": "1390 × 160 × 13.75 mm (26–29 × M12)",
+    "material_or_grade": "Inlaid 18% Tungsten HSS (DIN 1.3355) or Fine-Grain TCT Carbide",
+    "key_specification": "62–64 HRC (HSS) · Straightness ≤ 0.05 mm/m · 22°–24° bevel",
+    "compat_reference": "Compatible with Polar 115 EM / E / X / XT / N guillotines (1390×160×13.75 mm)",
+    "datasheet_page_url": "https://indublades.eu/en/part/polar-115-1390x160x13-75-guillotine-knife/"
+  },
+  {
+    "sku_code": "IB-PEL-ERM-458",
+    "series": "S07",
+    "name_en": "Hot-Die Face Pelletizer Knives (45.8×24×0.9 / 46×13.2×0.9 mm) — Compatible with Erema Intarema / TVE",
+    "dimensions_mm": "45.8 × 24 × 0.9 mm / 46 × 13.2 × 0.9 mm",
+    "material_or_grade": "M2 High-Speed Steel (DIN 1.3343) or DIN 1.2379 (D2)",
+    "key_specification": "M2 HSS (1.3343): 61–64 HRC | DIN 1.2379 (D2): 58–60 HRC · Weight-matched sets (±0.5 g)",
+    "compat_reference": "Compatible with Erema Intarema / TVE hot-die face pelletizers (45.8×24×0.9 / 46×13.2×0.9 mm)",
+    "datasheet_page_url": "https://indublades.eu/en/part/erema-hot-die-pelletizer-knife-hss-d2/"
+  },
+  {
+    "sku_code": "IB-PKG-14112-ZZ",
+    "series": "S08",
+    "name_en": "Stainless 1.4112 (440B) Zigzag & Serrated VFFS / HFFS Packaging Cutoff Knives",
+    "dimensions_mm": "Pitch 2 / 3 / 4 / 6 mm · Custom L",
+    "material_or_grade": "Martensitic Stainless Steel DIN 1.4112 / X90CrMoV18 (AISI 440B)",
+    "key_specification": "56–58 HRC · Corrosion-resistant · Precision ground zigzag teeth",
+    "compat_reference": "Compatible with Multivac / Ulma / Ilapak / Syntegon VFFS & flow-wrap machinery",
+    "datasheet_page_url": "https://indublades.eu/en/part/vffs-zig-zag-toothed-packaging-knife-1-4112/"
+  },
+  {
+    "sku_code": "IB-SLT-CR762",
+    "series": "S06",
+    "name_en": "Ø76.2 × Ø19.05 mm (3\" × 3/4\") Pneumatic Crush-Cut / Score Slitter Knife — Compatible with Tidland / Dienes Holders",
+    "dimensions_mm": "Ø76.2 × Ø19.05 × 6.35 mm",
+    "material_or_grade": "DIN 1.2379 (D2), 100Cr6 (52100) or PM-HSS (ASP23)",
+    "key_specification": "60–62 HRC · Concentric ground bore · Sharp or R0.1–R0.3 radius edge",
+    "compat_reference": "Compatible with Tidland / Dienes / Mario Cotta pneumatic crush-cut score holders (Ø76.2×Ø19.05×6.35 mm)",
+    "datasheet_page_url": "https://indublades.eu/en/part/crush-cut-score-slitter-knife-76-2x19-05/"
+  },
+  {
+    "sku_code": "IB-DOC-30015-LAM",
+    "series": "S11",
+    "name_en": "30 × 0.15 mm Lamella Flexo & Gravure Doctor Blade — Refined Carbon & Stainless (100 m Coil)",
+    "dimensions_mm": "30.0 × 0.15 mm · 100 m Coil (Lamella)",
+    "material_or_grade": "Refined Spring Carbon Steel (DIN 1.1274 / C100S) or Martensitic Stainless Steel",
+    "key_specification": "580–610 HV · Precision stepped lamella tip (0.065–0.085 mm) · Straightness ≤ 0.6 mm / 3 m",
+    "compat_reference": "Standard European CI flexo, narrow-web label, gravure & coating doctor blade chambers (30×0.15 mm)",
+    "datasheet_page_url": "https://indublades.eu/en/part/doctor-blade-30x0-15-lamella-carbon-stainless/"
+  },
+  {
+    "sku_code": "IB-DOC-30015-CER",
+    "series": "S11",
+    "name_en": "30 × 0.15 mm Ceramic-Coated Long-Life Doctor Blade — Bevel / Lamella (100 m Coil)",
+    "dimensions_mm": "30.0 × 0.15 mm · 100 m Coil (Ceramic)",
+    "material_or_grade": "High-Purity Alloy Spring Steel with Wear-Resistant Ceramic Surface Coating",
+    "key_specification": "1,100–1,300 HV coated edge · Precision ground bevel or lamella tip · Low anilox wear",
+    "compat_reference": "High-speed European flexo & gravure chambers running titanium-dioxide white, metallic, UV or abrasive coatings",
+    "datasheet_page_url": "https://indublades.eu/en/part/doctor-blade-30x0-15-ceramic-coated-bevel/"
+  },
+  {
+    "sku_code": "IB-BAT-1109010-HM",
+    "series": "S12",
+    "name_en": "Ø110 × Ø90 × 1.0 mm Solid Carbide Rotary Slitter Ring — EV Battery Electrode & Foil Lines",
+    "dimensions_mm": "Ø110 × Ø90 × 1.0 mm (Mirror Ring)",
+    "material_or_grade": "Sub-Micron Solid Tungsten Carbide (ISO K05–K20 · Mirror-Lapped)",
+    "key_specification": "92.2–93.6 HRA · Flatness ≤ 0.002 mm · Thickness ±0.002 mm · 100× burr-free edge check",
+    "compat_reference": "Precision lithium-ion battery cathode/anode electrode foil & separator slitter-rewinders (Ø110×Ø90×1.0 mm; also Ø100×Ø65 & Ø130×Ø88)",
+    "datasheet_page_url": "https://indublades.eu/en/part/ev-battery-carbide-slitter-110x90x1-0/"
+  },
+  {
+    "sku_code": "IB-FIB-1351909-HM",
+    "series": "S12",
+    "name_en": "135 × 19 × 0.9 mm Solid Tungsten Carbide Staple Fiber & Tow Chopping Blade",
+    "dimensions_mm": "135 × 19 × 0.9 mm (Carbide Bar)",
+    "material_or_grade": "Sub-Micron Solid Tungsten Carbide (ISO K10–K30 · Tough Wear Grade)",
+    "key_specification": "91.8–93.2 HRA · Precision double bevel · ±0.01 mm thickness · 100× edge check",
+    "compat_reference": "Compatible with Lummus / Fleissner / Neumag & European staple-fiber, glass-fiber roving & carbon tow rotary cutters (135×19×0.9 mm)",
+    "datasheet_page_url": "https://indublades.eu/en/part/staple-fiber-carbide-blade-135x19x0-9/"
+  }
+]
